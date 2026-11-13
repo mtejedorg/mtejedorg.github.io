@@ -215,7 +215,7 @@ const modalData = {
             { label: 'ybvr.com ↗', url: 'https://ybvr.com/' }
         ],
         description: `
-            <p>Live sport and music in VR and MR on Meta Quest, with the viewer in control: seamless switching between several immersive 180°/360° cameras and flat 2D feeds in the same experience, so each viewer chooses what to watch and how. I led the client side from prototype through release and live iteration, and built the team that shipped it. Xtadium carried NBA games for some years, its flagship content, alongside EuroLeague fixtures such as Real Madrid–Barcelona, streamed at a steady 8K and 60 fps.</p>
+            <p>Live sport and music in VR and MR on Meta Quest, with the viewer in control: switching between several immersive 180°/360° cameras and flat 2D feeds in the same experience, so each viewer chooses what to watch and how. I led the client side from prototype through release and live iteration, and built the team that shipped it. Xtadium carried NBA games for some years, its flagship content, alongside EuroLeague fixtures such as Real Madrid–Barcelona, streamed at a steady 8K and 60 fps.</p>
             <h4>What I owned</h4>
             <ul>
                 <li><strong>Multi-camera experience:</strong> several immersive and flat 2D cameras combined in one XR scene, switched without a visible cut, which made the app far more interactive. I co-designed it, technically and in UI/UX, led its client and SDK development and wrote the main parts, and maintained the player; the backend was another team's.</li>
@@ -249,7 +249,7 @@ const modalData = {
         tech: ['Google ADK', 'Vertex AI Search', 'Vector embeddings', 'Gemini API', 'RAG', 'FastAPI', 'Docker', 'Cloud Run', 'Firebase'],
         links: [],
         description: `
-            <p>An assistant over YBVR's video catalogue, designed and launched from scratch. Production-ready in one month and used by real users since; I don't publish usage numbers.</p>
+            <p>An assistant over YBVR's video catalogue. I led it and designed its AI features, and built the Android XR client and the Firebase side. First version in production in about a month and used by real users since; I don't publish usage numbers.</p>
             <h4>What's inside</h4>
             <ul>
                 <li><strong>Agents:</strong> coordinator and specialist agents on Google ADK with declarative tool schemas, structured validation (Pydantic) and multi-step tool execution.</li>
@@ -284,7 +284,6 @@ const modalData = {
             <h4>What's inside</h4>
             <ul>
                 <li><strong>Generated UI:</strong> screens assembled at runtime from backend data, editable from a website and loaded instantly in the app; releases only for new features.</li>
-                <li><strong>Responsiveness:</strong> menus about 90% more responsive than the previous application.</li>
                 <li><strong>Foundations:</strong> dependency injection with Zenject, Addressables for remote content, assembly definitions, object pooling, and the editor tools that kept the workflow out of the build queue.</li>
             </ul>`
     },

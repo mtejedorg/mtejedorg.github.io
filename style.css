@@ -628,3 +628,22 @@ svg.focusing .c-star.near .c-glow { opacity: 0.55; }
     .toggle-hint { display: none; }
     .skills-toggle button { min-height: 44px; padding: 0 1.1rem; }
 }
+
+/* Experience as a timeline: each role's bullets fold behind a disclosure */
+.role-details { margin: 0 0 1rem; }
+.role-details > summary {
+    display: inline-flex; align-items: center; gap: .4rem; min-height: 44px;
+    cursor: pointer; color: var(--accent); font-weight: 600; font-size: .92rem; list-style: none;
+}
+.role-details > summary::-webkit-details-marker { display: none; }
+.role-details > summary::after { content: "+"; font-family: var(--font-mono, monospace); }
+.role-details[open] > summary::after { content: "\2212"; }
+.role-details > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.role-details[open] > .bullet-list { margin-top: .25rem; }
+
+/* Which body of work a project card belongs to */
+.project-group { display: block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 0.35rem; }
+
+/* Image credit and outside links under a project card */
+.project-credit { margin-top: 0.75rem; font-size: 0.8rem; color: var(--text-2); }
+.project-credit a { color: var(--accent); display: inline-block; padding: 0.35rem 0; }

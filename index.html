@@ -42,9 +42,9 @@
             <a href="#hero" class="nav-logo"><span>&lt;</span>MT<span> /&gt;</span></a>
 
             <nav class="nav-links" id="nav-links" aria-label="Sections">
+                <a href="#projects">Projects</a>
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
                 <a href="#skills">Skills</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
@@ -80,13 +80,10 @@
 
                     <ul class="hero-proof">
                         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Shipped Xtadium for Meta Quest, among other apps; featured in Mark Zuckerberg's <a href="https://youtu.be/3FGpCWz6ADE" target="_blank" rel="noopener">Meta Connect 2023 keynote ↗</a></span></li>
-                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>It has streamed NBA and EuroLeague basketball in VR, with seamless switching between immersive and flat 2D cameras</span></li>
-                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Built and led a team of eight engineers, and designed a multi-agent AI assistant</span></li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>It has streamed NBA and EuroLeague basketball in VR, with switching between immersive and flat 2D cameras</span></li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Built and led a team that reached eight engineers, myself included</span></li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Led a multi-agent AI assistant now in production (Google ADK, Gemini, RAG); built its Android XR client and Firebase side</span></li>
                     </ul>
-
-                    <p class="hero-description">
-                        Nine years of engineering, more than seven of them at YBVR in Unity, C# and XR. I took over the client architecture alone in 2020, built and led its XR client team of eight engineers, and spent my final year as Lead Project Engineer on architecture and new-hardware prototypes. Unity and C#, native SDKs, and apps on Meta Quest, PICO, VIVEPORT, iOS, Android and Android TV. Now building two games of my own.
-                    </p>
 
                     <div class="hero-actions">
                         <a href="#projects" class="btn btn-primary btn-lg">
@@ -102,7 +99,7 @@
 
                     <div class="hero-stats">
                         <div class="card stat-card"><span class="stat-number">7+</span><span class="stat-label">years in Unity, C# and XR</span></div>
-                        <div class="card stat-card"><span class="stat-number">8</span><span class="stat-label">engineers in the team I built and led</span></div>
+                        <div class="card stat-card"><span class="stat-number">8</span><span class="stat-label">engineers in the team I built and led, myself included</span></div>
                         <div class="card stat-card"><span class="stat-number">8K</span><span class="stat-label">60 fps live sports in VR on Meta Quest</span></div>
                         <div class="card stat-card"><span class="stat-number">2</span><span class="stat-label">games in development</span></div>
                     </div>
@@ -116,6 +113,173 @@
                             <span class="avatar-location">Madrid, Spain</span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-lead">Real captures where a public image exists; schematic diagrams for internal work that has no public screenshot.</p>
+                </div>
+
+                <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="games">Games</button>
+                    <button class="filter-btn" data-filter="xr">XR</button>
+                    <button class="filter-btn" data-filter="ai">AI and agents</button>
+                    <button class="filter-btn" data-filter="sdk">SDKs and tooling</button>
+                    <button class="filter-btn" data-filter="ybvr">YBVR</button>
+                    <button class="filter-btn" data-filter="valid">Valid</button>
+                    <button class="filter-btn" data-filter="own">Own projects</button>
+                </div>
+
+                <div class="projects-grid" data-carousel>
+                    <article class="card project-card" data-category="xr ybvr">
+                        <div class="project-img-wrapper">
+                            <img src="assets/xtadium_launch_artwork.jpg" alt="Xtadium launch artwork from Meta's newsroom, November 2022: the Xtadium logo over athletes from several sports" class="project-img" loading="lazy" width="1200" height="675">
+                            <span class="badge">Shipped product</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Shipped at YBVR</span>
+                            <h3>Xtadium, VR live sports</h3>
+                            <p>Live sport and music in VR and MR on Meta Quest. Viewers switch between several immersive 180°/360° cameras and flat 2D feeds in one experience, choosing what to watch and how, and watch together in a synchronized Watch Party. Carried NBA games for some years, broadcast EuroLeague's Real Madrid–Barcelona in VR and ran live at the Mutua Madrid Open.</p>
+                            <div class="tech-tags"><span class="tag">Unity</span><span class="tag">Meta Quest</span><span class="tag">OpenXR</span><span class="tag">Photon</span></div>
+                            <div class="project-links">
+                                <button class="btn-link view-project-btn" data-modal="modal-xtadium">Details →</button>
+                                <a href="https://youtu.be/3FGpCWz6ADE" target="_blank" rel="noopener" class="btn-link-secondary">Connect 2023 keynote ↗</a>
+                            </div>
+                            <p class="project-credit">Launch artwork: Meta newsroom. See it running: <a href="https://www.ybvr.com/products/xtadium" target="_blank" rel="noopener">official Xtadium page ↗</a> · <a href="https://about.fb.com/news/2022/11/xtadium-quest-sports-in-vr/" target="_blank" rel="noopener">Meta's launch post, with video ↗</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card project-card" data-category="ai sdk ybvr">
+                        <div class="project-img-wrapper">
+                            <div class="diagram-visual" aria-hidden="true" data-diagram="ai"></div>
+                            <span class="badge badge-ok">In production</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Shipped at YBVR</span>
+                            <h3>Multi-agent AI assistant</h3>
+                            <p>An assistant over YBVR's video catalogue: Google ADK agents, RAG over video embeddings in Vertex AI, Gemini, FastAPI on Cloud Run. I led it and designed its AI features, and built the Android XR client and the Firebase side. First version in production in about a month. Model routing and prompt caching to keep token cost down; offline synthetic prompt harnesses and mock agent runners for testing.</p>
+                            <div class="tech-tags"><span class="tag">Google ADK</span><span class="tag">Vertex AI</span><span class="tag">RAG</span><span class="tag">Python</span></div>
+                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-ai">Details →</button></div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card" data-category="sdk ybvr">
+                        <div class="project-img-wrapper">
+                            <div class="diagram-visual" aria-hidden="true" data-diagram="sdk"></div>
+                            <span class="badge">Core engineering</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Shipped at YBVR</span>
+                            <h3>Native multi-platform SDK</h3>
+                            <p>The layer under Xtadium and the white-label apps: a C++ core, Java and Kotlin bridges, a Unity C# layer, and Vulkan/OpenGL ES plugins that stream video buffers to the GPU. Unity SDK since 2019, Android 2021, iOS 2023, plus Android TV.</p>
+                            <div class="tech-tags"><span class="tag">C++</span><span class="tag">Java / Kotlin</span><span class="tag">Vulkan</span><span class="tag">ExoPlayer</span></div>
+                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-sdk">Details →</button></div>
+                        </div>
+                    </article>
+
+                    <!-- synced from CluckWars portfolio.json -->
+                    <article class="card project-card accent-amber" data-category="games own" data-slug="cluckwars">
+                        <div class="project-img-wrapper">
+                            <img src="assets/cluckwars_preview.jpg" alt="Cluck Wars: a yellow chicken mid-match, with the score HUD, ability buttons and a 00:22 timer" class="project-img" loading="lazy">
+                            <span class="badge badge-amber">Solo · built with AI agents</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Own project · in development</span>
+                            <h3>Cluck Wars</h3>
+                            <p>A four-player free-for-all arena game. Players pick one of four chicken classes, collect food, bank it at their base and steal from rivals in 45-second matches. No hit points: fights are about taking food and buying time. Built in Unity 6 with Photon Fusion 2, by me and my team of Claude Code subagents, behind a five-layer verification system.</p>
+                            <div class="tech-tags"><span class="tag">Unity 6</span><span class="tag">C#</span><span class="tag">Photon Fusion 2</span><span class="tag">Zenject</span><span class="tag">URP</span></div>
+                            <div class="project-links">
+                                <button class="btn-link view-project-btn" data-modal="modal-cluckwars">Details →</button>
+                                <a href="https://mtejedorg.github.io/CluckWars/" target="_blank" rel="noopener" class="btn-link">Site →</a>
+                                <a href="https://github.com/mtejedorg/CluckWars" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- synced from SaintManick2026 portfolio.json -->
+                    <article class="card project-card accent-magenta" data-category="games own" data-slug="saintmanick">
+                        <div class="project-img-wrapper">
+                            <img src="assets/saintmanick_preview.jpg" alt="Saint Manick: Nick, in cyan outline, runs along a neon-lit street in Zone 1 with a magenta Runner close behind" class="project-img" loading="lazy">
+                            <span class="badge badge-magenta">Solo · built with AI agents</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Own project · in development</span>
+                            <h3>Saint Manick</h3>
+                            <p>A 2.5D action-roguelite beat'em up where enemy telegraphs and traps follow the world's tempo and the player is never forced to act on the beat. Early development: a ten-zone vertical slice is playable. Built solo with a team of 16 Claude Code subagents I designed, and a validation gate every change must pass.</p>
+                            <div class="tech-tags"><span class="tag">Godot 4.6</span><span class="tag">GDScript</span><span class="tag">State machines</span><span class="tag">Signal bus</span><span class="tag">Automated tests</span></div>
+                            <div class="project-links">
+                                <button class="btn-link view-project-btn" data-modal="modal-saintmanick">Details →</button>
+                                <a href="https://mtejedorg.github.io/SaintManick2026/" target="_blank" rel="noopener" class="btn-link">Site →</a>
+                                <a href="https://github.com/mtejedorg/SaintManick2026" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- synced by brief 06 -->
+                    <article class="card project-card" data-category="ai sdk own" data-slug="cvkit">
+                        <div class="project-img-wrapper">
+                            <img src="assets/cvbuilder_sample.png" alt="A sample CV page produced by cv-builder for a fictional candidate" class="project-img" loading="lazy" style="object-position: top;">
+                            <span class="badge badge-ok">Open source</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Own project · open source</span>
+                            <h3>cvkit</h3>
+                            <p>Three Claude Code skills that share one rule: nothing is claimed that its source does not back. cv-builder tailors a CV, cover letter and portfolio to a posting and compiles verified A4 PDFs; portfolio builds this site and the project sites it links to; linkedin audits and rewrites profile sections. Built with the same agents it describes.</p>
+                            <div class="tech-tags"><span class="tag">Claude Code</span><span class="tag">Python</span><span class="tag">Agent workflow</span></div>
+                            <div class="project-links">
+                                <a href="https://mtejedorg.github.io/cvkit/" target="_blank" rel="noopener" class="btn-link">Site →</a>
+                                <a href="https://github.com/mtejedorg/cvkit" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card" data-category="xr ai ybvr">
+                        <div class="project-img-wrapper">
+                            <div class="diagram-visual" aria-hidden="true" data-diagram="spatial"></div>
+                            <span class="badge">Prototypes</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">At YBVR</span>
+                            <h3>Spatial and smart-glasses prototypes</h3>
+                            <p>Meta Spatial SDK and Android XR prototypes for spatial video and panels, and a Kotlin abstraction layer for smart glasses (display, interaction, camera capture, BLE audio) with a voice assistant on top. 2025–2026.</p>
+                            <div class="tech-tags"><span class="tag">Meta Spatial SDK</span><span class="tag">Android XR</span><span class="tag">Kotlin</span></div>
+                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-spatial">Details →</button></div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card" data-category="sdk ybvr">
+                        <div class="project-img-wrapper">
+                            <div class="diagram-visual" aria-hidden="true" data-diagram="tools"></div>
+                            <span class="badge">Tooling</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">Shipped at YBVR</span>
+                            <h3>Data-driven UI and editor tooling</h3>
+                            <p>Xtadium's UI as a procedurally generated system fed by CMS contracts and server state, with dependency injection, Addressables for remote content, and the editor tools that kept designers out of the build queue.</p>
+                            <div class="tech-tags"><span class="tag">UI Toolkit</span><span class="tag">Zenject</span><span class="tag">Addressables</span></div>
+                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-tools">Details →</button></div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card" data-category="sdk valid">
+                        <div class="project-img-wrapper">
+                            <div class="diagram-visual" aria-hidden="true" data-diagram="euicc"></div>
+                            <span class="badge">Hardware tooling</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-group">At Valid</span>
+                            <h3>eUICC emulator and desktop tooling</h3>
+                            <p>A C++ emulator standing in for embedded-SIM hardware during development and QA, and the .NET desktop tools (C#, VB) the team used to create, analyze and test eUICCs. Valid, 2017–2018.</p>
+                            <div class="tech-tags"><span class="tag">C++</span><span class="tag">.NET</span><span class="tag">C#</span></div>
+                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-euicc">Details →</button></div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -152,7 +316,7 @@
                     <article class="card about-card">
                         <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
                         <h3>Leading while still shipping</h3>
-                        <p>Took over the client architecture alone in 2020, built the Xtadium team to eight engineers and ran it: 1:1s, reviews, coding standards, roadmaps for executives and clients. Kept writing the SDK, the UI and the performance work throughout.</p>
+                        <p>Took over the client architecture alone in 2020, built the Xtadium team to eight engineers, myself included, and ran it: 1:1s, reviews, coding standards, roadmaps for executives and clients. Kept writing the SDK, the UI and the performance work throughout.</p>
                     </article>
                 </div>
             </div>
@@ -207,11 +371,16 @@
                                 </div>
                                 <p class="role-summary">Final year at YBVR after handing over the client team: software architecture, feasibility prototypes and AI engineering, with one engineer reporting to me and close coordination with product, QA and design.</p>
                                 <ul class="bullet-list">
-                                    <li><strong>AI assistant:</strong> designed and launched a multi-agent assistant over the video catalogue (Google ADK, Vertex AI, Gemini, RAG), production-ready in one month.</li>
+                                    <li><strong>AI assistant:</strong> led and designed a multi-agent assistant over the video catalogue (Google ADK, Vertex AI, Gemini, RAG), and built its Android XR client and Firebase side; first version in production in about a month.</li>
                                     <li><strong>Prototypes:</strong> Meta Spatial SDK, Android XR, VIVE Wave and XREAL, and a smart-glasses abstraction layer in Kotlin with a voice assistant on top; a working build in the first week.</li>
-                                    <li><strong>Roadmap:</strong> owned the technical roadmap for new features and hardware, and presented roadmaps and prototypes to executives and clients.</li>
-                                    <li><strong>Workshops:</strong> ran the internal workshops on AI-assisted development (Claude Code skills, Unity MCP) that brought the engineering team into that way of working.</li>
                                 </ul>
+                                <details class="role-details">
+                                    <summary>More</summary>
+                                    <ul class="bullet-list">
+                                        <li><strong>Roadmap:</strong> owned the technical roadmap for new features and hardware, and presented roadmaps and prototypes to executives and clients.</li>
+                                        <li><strong>Workshops:</strong> ran the internal workshops on AI-assisted development (Claude Code skills, Unity MCP) that brought the engineering team into that way of working.</li>
+                                    </ul>
+                                </details>
                                 <div class="tech-tags">
                                     <span class="tag">Google ADK</span><span class="tag">GCP</span><span class="tag">Meta Spatial SDK</span><span class="tag">Android XR</span><span class="tag">Kotlin</span>
                                 </div>
@@ -227,11 +396,16 @@
                                     <li><strong>Shipped product:</strong> took Xtadium from prototype to a Meta Quest release that has carried NBA and EuroLeague games in VR and runs live at events such as the Mutua Madrid Open.</li>
                                     <li><strong>Team:</strong> took over the client architecture alone when the senior lead left in 2020, then hired the team and line-managed it to mid-2025, eight engineers including me: 1:1s, mentoring, code reviews, architecture and coding standards.</li>
                                     <li><strong>Native SDK:</strong> architected the C++/Java/Kotlin SDK under the Unity layer, with Vulkan and OpenGL ES plugins streaming video to the GPU; also shipped for Android TV.</li>
-                                    <li><strong>Multi-camera:</strong> co-designed, technically and in UI/UX, seamless switching between immersive 180°/360° and flat 2D cameras in one XR experience; led its client and SDK development, wrote the main parts and maintained the player.</li>
-                                    <li><strong>Data-driven UI:</strong> rebuilt the whole UI as a system edited from a web CMS, so layouts change without a release; menus became about 90% more responsive.</li>
                                     <li><strong>Performance:</strong> a firm 60 fps on the Oculus Go and 90/120 Hz on Quest, by profiling on device, managing CPU/GPU levels and moving video and UI onto Compositor Layers.</li>
-                                    <li><strong>Releases and live ops:</strong> around twenty apps through App Store Connect, Google Play Console, the Meta Store and VIVEPORT; Remote Config, feature flags, A/B testing, Addressables content drops, Meta in-app purchases, Crashlytics everywhere.</li>
                                 </ul>
+                                <details class="role-details">
+                                    <summary>More</summary>
+                                    <ul class="bullet-list">
+                                        <li><strong>Multi-camera:</strong> co-designed, technically and in UI/UX, switching between immersive 180°/360° and flat 2D cameras in one XR experience; led its client and SDK development, wrote the main parts and maintained the player.</li>
+                                        <li><strong>Data-driven UI:</strong> rebuilt the whole UI as a system edited from a web CMS, so layouts change without a release.</li>
+                                        <li><strong>Releases and live ops:</strong> apps through App Store Connect, Google Play Console, the Meta Store and VIVEPORT; Remote Config, feature flags, A/B testing, Addressables content drops, Meta in-app purchases, Crashlytics everywhere.</li>
+                                    </ul>
+                                </details>
                                 <div class="tech-tags">
                                     <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">C++</span><span class="tag">Java / Kotlin</span><span class="tag">Meta XR SDK</span><span class="tag">OpenXR</span><span class="tag">Jenkins</span>
                                 </div>
@@ -293,162 +467,6 @@
             </div>
         </section>
 
-        <section id="projects" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Work</span>
-                    <h2 class="section-title">Projects</h2>
-                    <p class="section-lead">Real captures where a public image exists; schematic diagrams for internal work that has no public screenshot.</p>
-                </div>
-
-                <div class="filter-tabs" role="tablist" aria-label="Filter projects">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="games">Games</button>
-                    <button class="filter-btn" data-filter="xr">XR</button>
-                    <button class="filter-btn" data-filter="ai">AI and agents</button>
-                    <button class="filter-btn" data-filter="sdk">SDKs and tooling</button>
-                    <button class="filter-btn" data-filter="ybvr">YBVR</button>
-                    <button class="filter-btn" data-filter="valid">Valid</button>
-                    <button class="filter-btn" data-filter="own">Own projects</button>
-                </div>
-
-                <div class="projects-grid" data-carousel>
-                    <article class="card project-card" data-category="xr ybvr">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="xtadium"></div>
-                            <span class="badge">Shipped product</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Xtadium, VR live sports</h3>
-                            <p>Live sport and music in VR and MR on Meta Quest. Viewers switch seamlessly between several immersive 180°/360° cameras and flat 2D feeds in one experience, choosing what to watch and how, and watch together in a synchronized Watch Party. Carried NBA games for some years, broadcast EuroLeague's Real Madrid–Barcelona in VR and ran live at the Mutua Madrid Open.</p>
-                            <div class="tech-tags"><span class="tag">Unity</span><span class="tag">Meta Quest</span><span class="tag">OpenXR</span><span class="tag">Photon</span></div>
-                            <div class="project-links">
-                                <button class="btn-link view-project-btn" data-modal="modal-xtadium">Details →</button>
-                                <a href="https://youtu.be/3FGpCWz6ADE" target="_blank" rel="noopener" class="btn-link-secondary">Connect 2023 keynote ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card" data-category="ai sdk ybvr">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="ai"></div>
-                            <span class="badge badge-ok">In production</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Multi-agent AI assistant</h3>
-                            <p>An assistant over YBVR's video catalogue: Google ADK agents, RAG over video embeddings in Vertex AI, Gemini, FastAPI on Cloud Run. Designed from scratch and production-ready in one month.</p>
-                            <div class="tech-tags"><span class="tag">Google ADK</span><span class="tag">Vertex AI</span><span class="tag">RAG</span><span class="tag">Python</span></div>
-                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-ai">Details →</button></div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card" data-category="sdk ybvr">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="sdk"></div>
-                            <span class="badge">Core engineering</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Native multi-platform SDK</h3>
-                            <p>The layer under Xtadium and the white-label apps: a C++ core, Java and Kotlin bridges, a Unity C# layer, and Vulkan/OpenGL ES plugins that stream video buffers to the GPU. Unity SDK since 2019, Android 2021, iOS 2023, plus Android TV.</p>
-                            <div class="tech-tags"><span class="tag">C++</span><span class="tag">Java / Kotlin</span><span class="tag">Vulkan</span><span class="tag">ExoPlayer</span></div>
-                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-sdk">Details →</button></div>
-                        </div>
-                    </article>
-
-                    <!-- synced from CluckWars portfolio.json -->
-                    <article class="card project-card accent-amber" data-category="games own" data-slug="cluckwars">
-                        <div class="project-img-wrapper">
-                            <img src="assets/cluckwars_preview.jpg" alt="Cluck Wars: a yellow chicken mid-match, with the score HUD, ability buttons and a 00:22 timer" class="project-img" loading="lazy">
-                            <span class="badge badge-amber">Solo · built with AI agents</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Cluck Wars</h3>
-                            <p>A four-player free-for-all arena game. Players pick one of four chicken classes, collect food, bank it at their base and steal from rivals in 45-second matches. No hit points: fights are about taking food and buying time. Built in Unity 6 with Photon Fusion 2, by me and my team of Claude Code subagents, behind a five-layer verification system.</p>
-                            <div class="tech-tags"><span class="tag">Unity 6</span><span class="tag">C#</span><span class="tag">Photon Fusion 2</span><span class="tag">Zenject</span><span class="tag">URP</span></div>
-                            <div class="project-links">
-                                <button class="btn-link view-project-btn" data-modal="modal-cluckwars">Details →</button>
-                                <a href="https://mtejedorg.github.io/CluckWars/" target="_blank" rel="noopener" class="btn-link">Site →</a>
-                                <a href="https://github.com/mtejedorg/CluckWars" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- synced from SaintManick2026 portfolio.json -->
-                    <article class="card project-card accent-magenta" data-category="games own" data-slug="saintmanick">
-                        <div class="project-img-wrapper">
-                            <img src="assets/saintmanick_preview.jpg" alt="Saint Manick: Nick, in cyan outline, runs along a neon-lit street in Zone 1 with a magenta Runner close behind" class="project-img" loading="lazy">
-                            <span class="badge badge-magenta">Solo · built with AI agents</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Saint Manick</h3>
-                            <p>A 2.5D action-roguelite beat'em up where enemy telegraphs and traps follow the world's tempo and the player is never forced to act on the beat. Early development: a ten-zone vertical slice is playable. Built solo with a team of 16 Claude Code subagents I designed, and a validation gate every change must pass.</p>
-                            <div class="tech-tags"><span class="tag">Godot 4.6</span><span class="tag">GDScript</span><span class="tag">State machines</span><span class="tag">Signal bus</span><span class="tag">Automated tests</span></div>
-                            <div class="project-links">
-                                <button class="btn-link view-project-btn" data-modal="modal-saintmanick">Details →</button>
-                                <a href="https://mtejedorg.github.io/SaintManick2026/" target="_blank" rel="noopener" class="btn-link">Site →</a>
-                                <a href="https://github.com/mtejedorg/SaintManick2026" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- synced by brief 06 -->
-                    <article class="card project-card" data-category="ai sdk own" data-slug="cvkit">
-                        <div class="project-img-wrapper">
-                            <img src="assets/cvbuilder_sample.png" alt="A sample CV page produced by cv-builder for a fictional candidate" class="project-img" loading="lazy" style="object-position: top;">
-                            <span class="badge badge-ok">Open source</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>cvkit</h3>
-                            <p>Three Claude Code skills that share one private fact file and one rule: nothing is claimed that the file does not back. cv-builder tailors a CV, cover letter and portfolio to a posting and compiles verified A4 PDFs; portfolio builds this site and the project sites it links to; linkedin audits and rewrites profile sections. Built with the same agents it describes.</p>
-                            <div class="tech-tags"><span class="tag">Claude Code</span><span class="tag">Python</span><span class="tag">Agent workflow</span></div>
-                            <div class="project-links">
-                                <a href="https://mtejedorg.github.io/cvkit/" target="_blank" rel="noopener" class="btn-link">Site →</a>
-                                <a href="https://github.com/mtejedorg/cvkit" target="_blank" rel="noopener" class="btn-link-secondary">GitHub ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card" data-category="xr ai ybvr">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="spatial"></div>
-                            <span class="badge">Prototypes</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Spatial and smart-glasses prototypes</h3>
-                            <p>Meta Spatial SDK and Android XR prototypes for spatial video and panels, and a Kotlin abstraction layer for smart glasses (display, interaction, camera capture, BLE audio) with a voice assistant on top. 2025–2026.</p>
-                            <div class="tech-tags"><span class="tag">Meta Spatial SDK</span><span class="tag">Android XR</span><span class="tag">Kotlin</span></div>
-                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-spatial">Details →</button></div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card" data-category="sdk ybvr">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="tools"></div>
-                            <span class="badge">Tooling</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Data-driven UI and editor tooling</h3>
-                            <p>Xtadium's UI as a procedurally generated system fed by CMS contracts and server state, with dependency injection, Addressables for remote content, and the editor tools that kept designers out of the build queue.</p>
-                            <div class="tech-tags"><span class="tag">UI Toolkit</span><span class="tag">Zenject</span><span class="tag">Addressables</span></div>
-                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-tools">Details →</button></div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card" data-category="sdk valid">
-                        <div class="project-img-wrapper">
-                            <div class="diagram-visual" aria-hidden="true" data-diagram="euicc"></div>
-                            <span class="badge">Hardware tooling</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>eUICC emulator and desktop tooling</h3>
-                            <p>A C++ emulator standing in for embedded-SIM hardware during development and QA, and the .NET desktop tools (C#, VB) the team used to create, analyze and test eUICCs. Valid, 2017–2018.</p>
-                            <div class="tech-tags"><span class="tag">C++</span><span class="tag">.NET</span><span class="tag">C#</span></div>
-                            <div class="project-links"><button class="btn-link view-project-btn" data-modal="modal-euicc">Details →</button></div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
 
         <section id="skills" class="section">
             <div class="container">
@@ -526,7 +544,7 @@
                     <div class="contact-header">
                         <span class="section-tag">Contact</span>
                         <h2 class="section-title">Let's talk</h2>
-                        <p class="contact-subtitle">Email is the fastest way to reach me. I'm in Madrid, open to hybrid, remote or on-site, and happy to travel.</p>
+                        <p class="contact-subtitle">Email is the fastest way to reach me. I'm an EU citizen based in Madrid, open to hybrid, remote or on-site, and happy to travel.</p>
                     </div>
                     <div class="contact-links">
                         <button class="contact-item contact-email" type="button" data-user="marco.tejedorg" data-host="gmail" data-tld="com" aria-label="Open your email client">
