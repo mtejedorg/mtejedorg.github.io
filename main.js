@@ -233,7 +233,7 @@ const modalData = {
         tech: ['C++', 'Java', 'Kotlin', 'C#', 'Vulkan', 'OpenGL ES', 'ExoPlayer / Media3', 'JNI'],
         links: [],
         description: `
-            <p>The engineering layer under Xtadium and YBVR's white-label apps: one native core reused across products instead of tied to any single app. I architected it and wrote most of the native rendering side; the iOS Swift layer I supervised.</p>
+            <p>The engineering layer under Xtadium and YBVR's white-label apps: one native core reused across products instead of tied to any single app. I architected it, with Vulkan and OpenGL ES rendering plugins; the iOS Swift layer I supervised.</p>
             <h4>What's inside</h4>
             <ul>
                 <li><strong>Rendering plugins:</strong> Vulkan and OpenGL ES C++ plugins behind Unity's native graphics interface, streaming raw video buffers to the GPU with no garbage-collection overhead.</li>
@@ -254,7 +254,7 @@ const modalData = {
             <ul>
                 <li><strong>Agents:</strong> coordinator and specialist agents on Google ADK with declarative tool schemas, structured validation (Pydantic) and multi-step tool execution.</li>
                 <li><strong>Retrieval:</strong> a multimodal RAG pipeline over video embeddings (temporal chunking, frame extraction) in Vertex AI vector search, with metadata filtering.</li>
-                <li><strong>Service:</strong> FastAPI microservices in Docker on Cloud Run, Firebase for state, secrets in GCP Secret Manager.</li>
+                <li><strong>Service:</strong> a FastAPI service in Docker on Cloud Run, which I used and modified, Firebase for state, secrets in GCP Secret Manager.</li>
                 <li><strong>Operating it:</strong> model routing and prompt caching to keep token cost in check; offline synthetic prompt harnesses and mock agent runners for testing.</li>
             </ul>`
     },
